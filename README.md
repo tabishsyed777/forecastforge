@@ -25,3 +25,57 @@ Open `index.html` for a static preview. It reads a local CSV and shows cadence, 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["forecastforge"]
+    root --> n0["samples/ (2 files): Project file"]
+    root --> n1[".github/ (1 files): GitHub Actions workflows"]
+    root --> n2["reports/ (1 files): Evaluation"]
+    root --> n3[".dockerignore: Project file"]
+    root --> n4[".nojekyll: Project file"]
+    root --> n5["app.js: JavaScript module"]
+    root --> ci[".github Workflows (CI)"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `forecastforge` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 15 |
+| **Primary Languages** | HTML (1), CSS (1), Python (1), JavaScript (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `reports/` | Directory | 1 | Evaluation and audit reports |
+| `samples/` | Directory | 2 | Project directory |
+| `.dockerignore` | File | 1 | Project file |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `.nojekyll` | File | 1 | Project file |
+| `app.js` | File | 1 | JavaScript module |
+| `Dockerfile` | File | 1 | Container image definition |
+| `forecastforge.py` | File | 1 | Python source module |
+| `index.html` | File | 1 | Web application entry page |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `requirements.txt` | File | 1 | Python dependency manifest |
+| `styles.css` | File | 1 | Stylesheet |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install dependencies** | `pip install -r requirements.txt` |
+| **Local preview** | `python3 -m http.server 8000` |
